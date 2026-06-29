@@ -1,4 +1,4 @@
-# RealityFrame
+# RealityFrame – Augmented Reality Photo Frame
 
 RealityFrame is a real-time computer vision project built with Python, OpenCV, and MediaPipe. It combines gesture recognition, background reconstruction, selective invisibility, and AR effects to create an interactive privacy and visual effects system.
 
