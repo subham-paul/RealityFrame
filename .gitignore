@@ -1,0 +1,48 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Build Files
+build/
+dist/
+
+# Test Outputs
+coverage/
+.pytest_cache/
+
+# Ignore generated assets
+assets/generated/
+
+# Ignore specific folders
+ar/
+vision/
+
+# Ignore specific file types
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# Ignore temporary files
+*.tmp
+*.bak
